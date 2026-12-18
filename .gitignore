@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+audit*.csv
+results.csv
+.DS_Store
